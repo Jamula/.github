@@ -22,6 +22,7 @@ Our projects give us a place to test those ideas in daily use. We build the tool
 - **Make decisions traceable.** We use GitHub issues to describe the problem, pull requests to explain the change, and tests to show what works.
 - **Give users choices.** We favor tools that work with infrastructure and AI providers users already have.
 - **Keep operating costs low.** Spellbook, for example, stores decks locally so players can use it without a paid backend.
+- **Use [Impeccable](https://impeccable.style) for web UI.** We recommend it for website and progressive web app (PWA) UI design, refinement, and accessibility work. Preserve the existing visual identity unless a redesign is explicitly requested; this recommendation does not apply to backend-only work.
 
 ## Get involved
 
