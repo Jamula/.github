@@ -24,6 +24,10 @@ Our projects give us a place to test those ideas in daily use. We build the tool
 - **Keep operating costs low.** Spellbook, for example, stores decks locally so players can use it without a paid backend.
 - **Use [Impeccable](https://impeccable.style) for web UI.** We recommend it for website and progressive web app (PWA) UI design, refinement, and accessibility work. Preserve the existing visual identity unless a redesign is explicitly requested; this recommendation does not apply to backend-only work.
 
+## Common rules
+
+Shared default-branch rules for every Jamula repository are in [Common rules](../docs/common-rules.md). A repository may add its own checks. Those checks stay in that repository.
+
 ## Get involved
 
 Found a bug or have an idea? Open an issue in the relevant repository. Tell us what you were trying to do, what happened, and what you expected. Please leave personal information and credentials out of public reports.
