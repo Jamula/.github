@@ -29,21 +29,30 @@ Observed 2026-12-20. The ruleset targets all repositories and the default branch
 - Secret scanning alerts created by the pull request must be closed before merge.
 - Both generic patterns and provider patterns block the merge.
 
+## Common repository settings
+
+These are set on the repositories, not copied into the organization ruleset.
+
+- Code Quality analysis is off. CodeQL security scanning remains the code-scanning check.
+- Where a repository already has a code-coverage rule, the floor is 98% line coverage and the maximum drop is 0. Games-STO, Andreja, and this `.github` repository do not have a coverage rule.
+- Secret scanning, push protection, and Dependabot security updates stay enabled. They are platform checks, not extra CodeQL runs.
+
 ## Common on repository rules, not yet on the organization ruleset
 
 Dismiss stale pull request approvals when new commits are pushed. Every repository that has its own pull-request rule already sets this. It is not part of the organization ruleset yet.
 
 ## Not common
 
-Do not move these to the organization ruleset. They differ by repository. One organization value would either weaken a stricter repository or block the others.
+Do not move these to the organization ruleset. They differ by repository, or one organization value would block repositories that do not have the check.
 
 - Required status checks. Each repository names its own.
-- Code coverage minimums. Observed thresholds are 80, 90, 95, and 98. One repository allows a 5-point drop.
 - Merge queue. Only Spellbook and SoftwareFactory use one.
-- Required CodeQL or Code Quality results. Only some repositories set these, and the thresholds differ.
+- Required CodeQL result thresholds. Only some repositories set these, and the thresholds differ.
 - Review of draft pull requests. Only Games-STO and Andreja request it.
 - Approval of the most recent push. Only Spellbook requires it.
 - Tag and release rules. Spellbook has a separate tag ruleset.
+
+CodeQL default setup still lists `javascript` and `typescript` beside `javascript-typescript` on several repositories. GitHub did not apply a language-list trim. Live analyses already use one JavaScript/TypeScript job, so that list is not a second scan.
 
 ## Where this applies
 
