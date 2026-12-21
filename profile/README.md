@@ -23,6 +23,10 @@ Our projects give us a place to test those ideas in daily use. We build the tool
 - **Give users choices.** We favor tools that work with infrastructure and AI providers users already have.
 - **Keep operating costs low.** Spellbook, for example, stores decks locally so players can use it without a paid backend.
 
+## Common rules
+
+Shared default-branch rules for every Jamula repository are in [Common rules](../docs/common-rules.md). A repository may add its own checks. Those checks stay in that repository.
+
 ## Get involved
 
 Found a bug or have an idea? Open an issue in the relevant repository. Tell us what you were trying to do, what happened, and what you expected. Please leave personal information and credentials out of public reports.
